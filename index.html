@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamentos de la Presencia Física y su Impacto en la Percepción Social</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header y Navegación -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-user-circle"></i>
+                    <span>Presencia Social</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="#fundamentos" class="nav-link">Fundamentos</a></li>
+                    <li><a href="#impacto" class="nav-link">Impacto</a></li>
+                    <li><a href="#factores" class="nav-link">Factores</a></li>
+                    <li><a href="#interactivo" class="nav-link">Quiz</a></li>
+                </ul>
+                <div class="nav-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="highlight">Presencia Física</span>
+                    <br>y Percepción Social
+                </h1>
+                <p class="hero-description">
+                    Descubre cómo tu presencia física influye en las percepciones sociales y 
+                    aprende a optimizar tu impacto en las interacciones interpersonales.
+                </p>
+                <button class="cta-button" onclick="scrollToSection('fundamentos')">
+                    Explorar Fundamentos
+                    <i class="fas fa-arrow-down"></i>
+                </button>
+            </div>
+            <div class="hero-visual">
+                <div class="presence-circle">
+                    <div class="inner-circle">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="orbit orbit-1">
+                        <div class="planet" data-tooltip="Postura"><i class="fas fa-standing"></i></div>
+                    </div>
+                    <div class="orbit orbit-2">
+                        <div class="planet" data-tooltip="Expresión facial"><i class="fas fa-smile"></i></div>
+                    </div>
+                    <div class="orbit orbit-3">
+                        <div class="planet" data-tooltip="Vestimenta"><i class="fas fa-tshirt"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fundamentos Section -->
+    <section id="fundamentos" class="fundamentos">
+        <div class="container">
+            <h2 class="section-title">Fundamentos de la Presencia Física</h2>
+            <p class="section-subtitle">
+                La presencia física engloba todos los aspectos visibles y observables de una persona que 
+                influyen en cómo otros la perciben y evalúan socialmente.
+            </p>
+            
+            <div class="fundamentos-grid">
+                <div class="fundamento-card" data-category="postura">
+                    <div class="card-icon">
+                        <i class="fas fa-male"></i>
+                    </div>
+                    <h3>Postura Corporal</h3>
+                    <p>La manera en que mantienes tu cuerpo comunica confianza, apertura y autoridad.</p>
+                    <ul class="card-details">
+                        <li>Postura erguida: Proyecta confianza</li>
+                        <li>Hombros relajados: Transmite calma</li>
+                        <li>Posición abierta: Invita al diálogo</li>
+                    </ul>
+                    <div class="card-meter">
+                        <div class="meter-fill" data-percentage="85"></div>
+                    </div>
+                </div>
+
+                <div class="fundamento-card" data-category="facial">
+                    <div class="card-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3>Expresión Facial</h3>
+                    <p>Las microexpresiones y gestos faciales revelan emociones y actitudes genuinas.</p>
+                    <ul class="card-details">
+                        <li>Sonrisa auténtica: Genera confianza</li>
+                        <li>Contacto visual: Demuestra interés</li>
+                        <li>Cejas relajadas: Proyecta calma</li>
+                    </ul>
+                    <div class="card-meter">
+                        <div class="meter-fill" data-percentage="92"></div>
+                    </div>
+                </div>
+
+                <div class="fundamento-card" data-category="vestimenta">
+                    <div class="card-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>Vestimenta y Arreglo</h3>
+                    <p>La ropa y el cuidado personal comunican valores, estatus y profesionalismo.</p>
+                    <ul class="card-details">
+                        <li>Vestimenta apropiada: Respeto por el contexto</li>
+                        <li>Higiene personal: Cuidado y respeto</li>
+                        <li>Coherencia de estilo: Autenticidad</li>
+                    </ul>
+                    <div class="card-meter">
+                        <div class="meter-fill" data-percentage="78"></div>
+                    </div>
+                </div>
+
+                <div class="fundamento-card" data-category="gestos">
+                    <div class="card-icon">
+                        <i class="fas fa-hands"></i>
+                    </div>
+                    <h3>Gesticulación</h3>
+                    <p>Los movimientos de manos y brazos enfatizan y complementan la comunicación verbal.</p>
+                    <ul class="card-details">
+                        <li>Gestos abiertos: Honestidad</li>
+                        <li>Movimientos controlados: Seguridad</li>
+                        <li>Sincronización: Coherencia</li>
+                    </ul>
+                    <div class="card-meter">
+                        <div class="meter-fill" data-percentage="70"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impacto Section -->
+    <section id="impacto" class="impacto">
+        <div class="container">
+            <h2 class="section-title">Impacto en la Percepción Social</h2>
+            
+            <div class="impacto-timeline">
+                <div class="timeline-item" data-time="0-7 segundos">
+                    <div class="timeline-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Primera Impresión</h3>
+                        <p>En los primeros 7 segundos, las personas forman juicios sobre competencia, confiabilidad y simpatía basándose principalmente en la apariencia física.</p>
+                        <div class="impact-stats">
+                            <div class="stat">
+                                <span class="stat-number">55%</span>
+                                <span class="stat-label">Lenguaje corporal</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">38%</span>
+                                <span class="stat-label">Tono de voz</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">7%</span>
+                                <span class="stat-label">Palabras</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-time="1-5 minutos">
+                    <div class="timeline-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Evaluación Cognitiva</h3>
+                        <p>El cerebro procesa información adicional para confirmar o ajustar las primeras impresiones, evaluando coherencia entre apariencia y comportamiento.</p>
+                        <div class="cognitive-factors">
+                            <div class="factor">Halo Effect</div>
+                            <div class="factor">Sesgo de Confirmación</div>
+                            <div class="factor">Categorización Social</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-time="5+ minutos">
+                    <div class="timeline-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Establecimiento de Relación</h3>
+                        <p>La presencia física continúa influyendo en la calidad y profundidad de la interacción social establecida.</p>
+                        <div class="relationship-indicators">
+                            <span class="indicator positive">Confianza</span>
+                            <span class="indicator positive">Respeto</span>
+                            <span class="indicator neutral">Neutralidad</span>
+                            <span class="indicator negative">Desconfianza</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Factores Psicológicos Section -->
+    <section id="factores" class="factores">
+        <div class="container">
+            <h2 class="section-title">Factores Psicológicos Subyacentes</h2>
+            
+            <div class="factores-container">
+                <div class="factor-card expandable" data-factor="evolutivo">
+                    <div class="factor-header" onclick="toggleFactor(this)">
+                        <h3><i class="fas fa-dna"></i> Psicología Evolutiva</h3>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                    <div class="factor-content">
+                        <p>Nuestro cerebro está programado evolutivamente para hacer juicios rápidos sobre otras personas como mecanismo de supervivencia.</p>
+                        <div class="factor-details">
+                            <div class="detail-item">
+                                <strong>Detección de amenazas:</strong> Evaluación inconsciente de seguridad
+                            </div>
+                            <div class="detail-item">
+                                <strong>Evaluación de estatus:</strong> Identificación de jerarquías sociales
+                            </div>
+                            <div class="detail-item">
+                                <strong>Compatibilidad reproductiva:</strong> Señales de salud y aptitud
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="factor-card expandable" data-factor="cognitivo">
+                    <div class="factor-header" onclick="toggleFactor(this)">
+                        <h3><i class="fas fa-lightbulb"></i> Sesgos Cognitivos</h3>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                    <div class="factor-content">
+                        <p>Los sesgos mentales influyen significativamente en cómo interpretamos las señales físicas de otros.</p>
+                        <div class="bias-grid">
+                            <div class="bias-item">
+                                <strong>Efecto Halo:</strong> Una característica positiva influye en toda la percepción
+                            </div>
+                            <div class="bias-item">
+                                <strong>Sesgo de Atractivo:</strong> Las personas atractivas son percibidas como más competentes
+                            </div>
+                            <div class="bias-item">
+                                <strong>Estereotipos:</strong> Generalizaciones basadas en apariencia
+                            </div>
+                            <div class="bias-item">
+                                <strong>Proyección:</strong> Atribuir nuestras características a otros
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="factor-card expandable" data-factor="cultural">
+                    <div class="factor-header" onclick="toggleFactor(this)">
+                        <h3><i class="fas fa-globe"></i> Influencias Culturales</h3>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                    <div class="factor-content">
+                        <p>Las normas culturales y sociales moldean significativamente nuestras percepciones sobre la presencia física apropiada.</p>
+                        <div class="cultural-examples">
+                            <div class="culture-item">
+                                <div class="culture-flag">🇪🇸</div>
+                                <div class="culture-detail">
+                                    <strong>España:</strong> Contacto visual directo, gestos expresivos, proximidad física en conversaciones
+                                </div>
+                            </div>
+                            <div class="culture-item">
+                                <div class="culture-flag">🇯🇵</div>
+                                <div class="culture-detail">
+                                    <strong>Japón:</strong> Reverencias, contacto visual limitado, gestos controlados, vestimenta formal
+                                </div>
+                            </div>
+                            <div class="culture-item">
+                                <div class="culture-flag">🇺🇸</div>
+                                <div class="culture-detail">
+                                    <strong>Estados Unidos:</strong> Apretones de manos firmes, sonrisas amplias, postura erguida, vestimenta business casual
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Interactivo -->
+    <section id="interactivo" class="quiz-section">
+        <div class="container">
+            <h2 class="section-title">Quiz Interactivo: Evaluación de Presencia</h2>
+            <p class="section-subtitle">Pon a prueba tu comprensión sobre los fundamentos de la presencia física</p>
+            
+            <div class="quiz-container">
+                <div class="quiz-question" id="question-container">
+                    <div class="question-number">Pregunta <span id="current-question">1</span> de <span id="total-questions">5</span></div>
+                    <h3 id="question-text"></h3>
+                    <div class="quiz-options" id="options-container"></div>
+                    <div class="quiz-feedback" id="feedback-container"></div>
+                    <button class="quiz-btn" id="next-btn" onclick="nextQuestion()" style="display: none;">Siguiente</button>
+                </div>
+                
+                <div class="quiz-results" id="results-container" style="display: none;">
+                    <h3>¡Quiz Completado!</h3>
+                    <div class="score-circle">
+                        <div class="score-text">
+                            <span id="final-score">0</span><span>%</span>
+                        </div>
+                    </div>
+                    <div class="results-feedback" id="results-feedback"></div>
+                    <button class="quiz-btn restart-btn" onclick="restartQuiz()">Intentar de Nuevo</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Presencia Social</h4>
+                    <p>Explorando los fundamentos de la presencia física y su impacto en las percepciones sociales.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="#fundamentos">Fundamentos</a></li>
+                        <li><a href="#impacto">Impacto Social</a></li>
+                        <li><a href="#factores">Factores Psicológicos</a></li>
+                        <li><a href="#interactivo">Quiz Interactivo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Conecta</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MiniMax Agent. Desarrollado con fines educativos.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
